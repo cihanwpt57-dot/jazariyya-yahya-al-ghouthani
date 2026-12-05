@@ -1,0 +1,227 @@
+[
+ {
+  "playlist_nr": 1,
+  "titel": "سلسلة شرح الجزرية للدكتور يحيى الغوثاني ( كل خميس حلقة جديدة )",
+  "video_id": "nSHPpawoKSA",
+  "dauer_s": 66,
+  "datei": "vortraege/001-vortrag.md",
+  "rohdaten": "rohdaten/001-vortrag.json",
+  "sammeldatei": "lesen/001-010.md"
+ },
+ {
+  "playlist_nr": 2,
+  "titel": "ما هي الجزرية ومن هو الإمام ابن الجزري ؟ ｜ شرح الجزرية 1 ｜ د. يحيى الغوثاني",
+  "video_id": "WzG3QtX350Y",
+  "dauer_s": 573,
+  "datei": "vortraege/002-1.md",
+  "rohdaten": "rohdaten/002-1.json",
+  "sammeldatei": "lesen/001-010.md"
+ },
+ {
+  "playlist_nr": 3,
+  "titel": "مقدمة الجزرية ومنهج ابن الجزري فيها  ｜ شرح الجزرية 2 ｜ د. يحيى الغوثاني",
+  "video_id": "snllMbiTIkM",
+  "dauer_s": 691,
+  "datei": "vortraege/003-2.md",
+  "rohdaten": "rohdaten/003-2.json",
+  "sammeldatei": "lesen/001-010.md"
+ },
+ {
+  "playlist_nr": 4,
+  "titel": "تعلم مخارج الحروف بطريقة مبسطة ｜ شرح الجزرية 3 ｜ د. يحيى الغوثاني",
+  "video_id": "fshfRiPTTEc",
+  "dauer_s": 567,
+  "datei": "vortraege/004-3.md",
+  "rohdaten": "rohdaten/004-3.json",
+  "sammeldatei": "lesen/001-010.md"
+ },
+ {
+  "playlist_nr": 5,
+  "titel": "تعلم كيف تتخلص من الخنخنة في قراءة القرآن ｜ المخرج الأول الجوف ｜ شرح الجزرية 4 ｜ د. يحيى الغوثاني",
+  "video_id": "LvKkaM0Lqks",
+  "dauer_s": 508,
+  "datei": "vortraege/005-4.md",
+  "rohdaten": "rohdaten/005-4.json",
+  "sammeldatei": "lesen/001-010.md"
+ },
+ {
+  "playlist_nr": 6,
+  "titel": "تعلم جميع مخارج الحلق واللسان  بأسهل طريقة مع د. يحيى الغوثاني ｜ شرح الجزرية 5",
+  "video_id": "oSGDIez90hw",
+  "dauer_s": 1037,
+  "datei": "vortraege/006-5.md",
+  "rohdaten": "rohdaten/006-5.json",
+  "sammeldatei": "lesen/001-010.md"
+ },
+ {
+  "playlist_nr": 7,
+  "titel": "اسئلة دقيقة ومهمة في علم التجويد ｜ لقاء مباشر مع د. يحيى الغوثاني",
+  "video_id": "kTOJFPa6Yfs",
+  "dauer_s": 4453,
+  "datei": "vortraege/007-vortrag.md",
+  "rohdaten": "rohdaten/007-vortrag.json",
+  "sammeldatei": "lesen/001-010.md"
+ },
+ {
+  "playlist_nr": 8,
+  "titel": "مخرج الشفتين ومخرج الخيشوم ｜ شرح الجزرية 6 ｜ د. يحيى الغوثاني",
+  "video_id": "EKCcWMkFUg8",
+  "dauer_s": 331,
+  "datei": "vortraege/008-6.md",
+  "rohdaten": "rohdaten/008-6.json",
+  "sammeldatei": "lesen/001-010.md"
+ },
+ {
+  "playlist_nr": 9,
+  "titel": "أسهل وأبسط طريقة لتعلم ألقاب وصفات الحروف ｜ شرح الجزرية 7 ｜ د. يحيى الغوثاني",
+  "video_id": "PsfPPq0fNQE",
+  "dauer_s": 592,
+  "datei": "vortraege/009-7.md",
+  "rohdaten": "rohdaten/009-7.json",
+  "sammeldatei": "lesen/001-010.md"
+ },
+ {
+  "playlist_nr": 10,
+  "titel": "الفوارق الدقيقة بين الجهر والهمس والشدة والرخاوة في علم التجويد ｜ شرح الجزرية 8 ｜ د.يحيى الغوثاني",
+  "video_id": "qVoE3-iI7MM",
+  "dauer_s": 474,
+  "datei": "vortraege/010-8.md",
+  "rohdaten": "rohdaten/010-8.json",
+  "sammeldatei": "lesen/001-010.md"
+ },
+ {
+  "playlist_nr": 11,
+  "titel": "حروف الاستعلاء  ومراتب التفخيم وهل  ترقق حروف الاستعلاء إذا كسرت ؟ ｜ شرح الجزرية 9 ｜ د.يحيى الغوثاني",
+  "video_id": "uvh3XAWfM70",
+  "dauer_s": 642,
+  "datei": "vortraege/011-9.md",
+  "rohdaten": "rohdaten/011-9.json",
+  "sammeldatei": "lesen/011-020.md"
+ },
+ {
+  "playlist_nr": 12,
+  "titel": "كيفية حدوث القلقلة والأخطاء التي يقع فيها الناس ｜ باب صفات الحروف ｜ شرح الجزرية 10｜ د.يحيى الغوثاني",
+  "video_id": "eTJbKTOo0h0",
+  "dauer_s": 823,
+  "datei": "vortraege/012-10.md",
+  "rohdaten": "rohdaten/012-10.json",
+  "sammeldatei": "lesen/011-020.md"
+ },
+ {
+  "playlist_nr": 13,
+  "titel": "اللين والانحراف والتكرار والتفشي والاستطالة ｜ نهاية باب صفات الحروف ｜ شرح الجزرية 11",
+  "video_id": "WcH55tdScKQ",
+  "dauer_s": 902,
+  "datei": "vortraege/013-11.md",
+  "rohdaten": "rohdaten/013-11.json",
+  "sammeldatei": "lesen/011-020.md"
+ },
+ {
+  "playlist_nr": 14,
+  "titel": "هل قراءة القرآن بالتجويد واجبة ؟ ｜ باب التجويد ｜ شرح الجزرية 12 ｜ د.يحيى الغوثاني",
+  "video_id": "9TZiT0aEgmE",
+  "dauer_s": 832,
+  "datei": "vortraege/014-12.md",
+  "rohdaten": "rohdaten/014-12.json",
+  "sammeldatei": "lesen/011-020.md"
+ },
+ {
+  "playlist_nr": 15,
+  "titel": "مراتب التلاوة ｜ الحدر التدوير التحقيق ｜ شرح الجزرية 13 ｜ د.يحيى الغوثاني",
+  "video_id": "5jTaWNuSF_0",
+  "dauer_s": 932,
+  "datei": "vortraege/015-13.md",
+  "rohdaten": "rohdaten/015-13.json",
+  "sammeldatei": "lesen/011-020.md"
+ },
+ {
+  "playlist_nr": 16,
+  "titel": "من أروع تنبيهات وتحذيرات الإمام ابن الجزري في مخارج الحروف ｜ شرح الجزرية 14 ｜ د.يحيى الغوثاني",
+  "video_id": "b5kl4gPDp6c",
+  "dauer_s": 1129,
+  "datei": "vortraege/016-14.md",
+  "rohdaten": "rohdaten/016-14.json",
+  "sammeldatei": "lesen/011-020.md"
+ },
+ {
+  "playlist_nr": 17,
+  "titel": "باب الراءات وأحكامها ｜ شرح الجزرية 15 ｜ د.يحيى الغوثاني",
+  "video_id": "R694bIzDkZI",
+  "dauer_s": 885,
+  "datei": "vortraege/017-15.md",
+  "rohdaten": "rohdaten/017-15.json",
+  "sammeldatei": "lesen/011-020.md"
+ },
+ {
+  "playlist_nr": 18,
+  "titel": "باب اللامات وأحكامٍ متفرقة ｜ شرح الجزرية 16 ｜ د.يحيى الغوثاني",
+  "video_id": "gzEPRnRBXuE",
+  "dauer_s": 729,
+  "datei": "vortraege/018-16.md",
+  "rohdaten": "rohdaten/018-16.json",
+  "sammeldatei": "lesen/011-020.md"
+ },
+ {
+  "playlist_nr": 19,
+  "titel": "باب الضاد والظاء ｜ شرح الجزرية 17 ｜ د.يحيى الغوثاني",
+  "video_id": "yjcuktzNZV8",
+  "dauer_s": 1379,
+  "datei": "vortraege/019-17.md",
+  "rohdaten": "rohdaten/019-17.json",
+  "sammeldatei": "lesen/011-020.md"
+ },
+ {
+  "playlist_nr": 20,
+  "titel": "باب النون والميم المشددتين والميم الساكنة وباب أحكام النون الساكنة والتنوين ｜ شرح الجزرية 18",
+  "video_id": "Mymgg52yud0",
+  "dauer_s": 611,
+  "datei": "vortraege/020-18.md",
+  "rohdaten": "rohdaten/020-18.json",
+  "sammeldatei": "lesen/011-020.md"
+ },
+ {
+  "playlist_nr": 21,
+  "titel": "ماذا قال ابن الجزري في باب المد ｜ شرح الجزرية 19 ｜ د.يحيى الغوثاني",
+  "video_id": "jEAg7KIpU7M",
+  "dauer_s": 836,
+  "datei": "vortraege/021-19.md",
+  "rohdaten": "rohdaten/021-19.json",
+  "sammeldatei": "lesen/021-025.md"
+ },
+ {
+  "playlist_nr": 22,
+  "titel": "شرح مبسط لباب معرفة الوقف والابتداء ｜ د.يحيى الغوثاني ｜ شرح الجزرية الحلقة العشرون 20",
+  "video_id": "KEjWGs5xAmQ",
+  "dauer_s": 521,
+  "datei": "vortraege/022-20.md",
+  "rohdaten": "rohdaten/022-20.json",
+  "sammeldatei": "lesen/021-025.md"
+ },
+ {
+  "playlist_nr": 23,
+  "titel": "باب المقطوع والموصول بشرح د.يحيى الغوثاني ｜ شرح الجزرية الحلقة الحادية والعشرون 21",
+  "video_id": "xv9D5KIZdHQ",
+  "dauer_s": 1611,
+  "datei": "vortraege/023-21.md",
+  "rohdaten": "rohdaten/023-21.json",
+  "sammeldatei": "lesen/021-025.md"
+ },
+ {
+  "playlist_nr": 24,
+  "titel": "باب التاءات بشرح د.يحيى الغوثاني ｜ شرح منظومة الجزرية الحلقة الثانية والعشرون 22",
+  "video_id": "owAEgZw50RY",
+  "dauer_s": 792,
+  "datei": "vortraege/024-22.md",
+  "rohdaten": "rohdaten/024-22.json",
+  "sammeldatei": "lesen/021-025.md"
+ },
+ {
+  "playlist_nr": 25,
+  "titel": "الحلقة الأخيرة همزة الوصل والروم والإشمام والخاتمة ｜ شرح الجزرية الحلقة 23 د. يحيى الغوثاني",
+  "video_id": "VW85zEoAD_8",
+  "dauer_s": 587,
+  "datei": "vortraege/025-23.md",
+  "rohdaten": "rohdaten/025-23.json",
+  "sammeldatei": "lesen/021-025.md"
+ }
+]
